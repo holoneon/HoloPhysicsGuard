@@ -1,0 +1,9 @@
+/opt/opensim/addon-modules/HoloPhysicsGuard/obj/Release/HoloPhysicsGuard.csproj.AssemblyReference.cache
+/opt/opensim/addon-modules/HoloPhysicsGuard/obj/Release/HoloPhysicsGuard.GeneratedMSBuildEditorConfig.editorconfig
+/opt/opensim/addon-modules/HoloPhysicsGuard/obj/Release/HoloPhysicsGuard.csproj.CoreCompileInputs.cache
+/opt/opensim/addon-modules/HoloPhysicsGuard/obj/Release/HoloPhysicsGuard.sourcelink.json
+/opt/opensim/bin/HoloPhysicsGuard.dll
+/opt/opensim/bin/HoloPhysicsGuard.pdb
+/opt/opensim/addon-modules/HoloPhysicsGuard/obj/Release/HoloPhys.41774269.Up2Date
+/opt/opensim/addon-modules/HoloPhysicsGuard/obj/Release/HoloPhysicsGuard.dll
+/opt/opensim/addon-modules/HoloPhysicsGuard/obj/Release/HoloPhysicsGuard.pdb

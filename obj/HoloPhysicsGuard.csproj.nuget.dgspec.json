@@ -1,0 +1,1015 @@
+{
+  "format": 1,
+  "restore": {
+    "/opt/opensim/addon-modules/HoloPhysicsGuard/HoloPhysicsGuard.csproj": {}
+  },
+  "projects": {
+    "/opt/opensim/OpenSim/Capabilities/OpenSim.Capabilities.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Capabilities/OpenSim.Capabilities.csproj",
+        "projectName": "OpenSim.Capabilities",
+        "projectPath": "/opt/opensim/OpenSim/Capabilities/OpenSim.Capabilities.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Capabilities/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Servers/OpenSim.Framework.Servers.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Servers/OpenSim.Framework.Servers.csproj"
+              },
+              "/opt/opensim/OpenSim/Services/Interfaces/OpenSim.Services.Interfaces.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Services/Interfaces/OpenSim.Services.Interfaces.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Data/OpenSim.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Data/OpenSim.Data.csproj",
+        "projectName": "OpenSim.Data",
+        "projectPath": "/opt/opensim/OpenSim/Data/OpenSim.Data.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Data/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj",
+        "projectName": "OpenSim.Framework.Console",
+        "projectPath": "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Framework/Console/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj",
+        "projectName": "OpenSim.Framework.Monitoring",
+        "projectPath": "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Framework/Monitoring/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj",
+        "projectName": "OpenSim.Framework",
+        "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Framework/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/ThirdParty/SmartThreadPool/SmartThreadPool.csproj": {
+                "projectPath": "/opt/opensim/ThirdParty/SmartThreadPool/SmartThreadPool.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Framework/Serialization/OpenSim.Framework.Serialization.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Framework/Serialization/OpenSim.Framework.Serialization.csproj",
+        "projectName": "OpenSim.Framework.Serialization",
+        "projectPath": "/opt/opensim/OpenSim/Framework/Serialization/OpenSim.Framework.Serialization.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Framework/Serialization/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              },
+              "/opt/opensim/OpenSim/Services/Interfaces/OpenSim.Services.Interfaces.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Services/Interfaces/OpenSim.Services.Interfaces.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj",
+        "projectName": "OpenSim.Framework.Servers.HttpServer",
+        "projectPath": "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Framework/Servers/HttpServer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              },
+              "/opt/opensim/ThirdParty/SmartThreadPool/SmartThreadPool.csproj": {
+                "projectPath": "/opt/opensim/ThirdParty/SmartThreadPool/SmartThreadPool.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Framework/Servers/OpenSim.Framework.Servers.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Framework/Servers/OpenSim.Framework.Servers.csproj",
+        "projectName": "OpenSim.Framework.Servers",
+        "projectPath": "/opt/opensim/OpenSim/Framework/Servers/OpenSim.Framework.Servers.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Framework/Servers/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Data/OpenSim.Data.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Data/OpenSim.Data.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Region/Framework/OpenSim.Region.Framework.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Region/Framework/OpenSim.Region.Framework.csproj",
+        "projectName": "OpenSim.Region.Framework",
+        "projectPath": "/opt/opensim/OpenSim/Region/Framework/OpenSim.Region.Framework.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Region/Framework/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Capabilities/OpenSim.Capabilities.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Capabilities/OpenSim.Capabilities.csproj"
+              },
+              "/opt/opensim/OpenSim/Data/OpenSim.Data.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Data/OpenSim.Data.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Monitoring/OpenSim.Framework.Monitoring.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Serialization/OpenSim.Framework.Serialization.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Serialization/OpenSim.Framework.Serialization.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Servers/OpenSim.Framework.Servers.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Servers/OpenSim.Framework.Servers.csproj"
+              },
+              "/opt/opensim/OpenSim/Region/PhysicsModules/SharedBase/OpenSim.Region.PhysicsModules.SharedBase.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Region/PhysicsModules/SharedBase/OpenSim.Region.PhysicsModules.SharedBase.csproj"
+              },
+              "/opt/opensim/OpenSim/Services/Interfaces/OpenSim.Services.Interfaces.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Services/Interfaces/OpenSim.Services.Interfaces.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Region/PhysicsModules/SharedBase/OpenSim.Region.PhysicsModules.SharedBase.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Region/PhysicsModules/SharedBase/OpenSim.Region.PhysicsModules.SharedBase.csproj",
+        "projectName": "OpenSim.Region.PhysicsModules.SharedBase",
+        "projectPath": "/opt/opensim/OpenSim/Region/PhysicsModules/SharedBase/OpenSim.Region.PhysicsModules.SharedBase.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Region/PhysicsModules/SharedBase/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/OpenSim/Services/Interfaces/OpenSim.Services.Interfaces.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/OpenSim/Services/Interfaces/OpenSim.Services.Interfaces.csproj",
+        "projectName": "OpenSim.Services.Interfaces",
+        "projectPath": "/opt/opensim/OpenSim/Services/Interfaces/OpenSim.Services.Interfaces.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/OpenSim/Services/Interfaces/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Console/OpenSim.Framework.Console.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              },
+              "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/Servers/HttpServer/OpenSim.Framework.Servers.HttpServer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/ThirdParty/SmartThreadPool/SmartThreadPool.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/ThirdParty/SmartThreadPool/SmartThreadPool.csproj",
+        "projectName": "SmartThreadPool",
+        "projectPath": "/opt/opensim/ThirdParty/SmartThreadPool/SmartThreadPool.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/ThirdParty/SmartThreadPool/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/opt/opensim/addon-modules/HoloPhysicsGuard/HoloPhysicsGuard.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/opt/opensim/addon-modules/HoloPhysicsGuard/HoloPhysicsGuard.csproj",
+        "projectName": "HoloPhysicsGuard",
+        "projectPath": "/opt/opensim/addon-modules/HoloPhysicsGuard/HoloPhysicsGuard.csproj",
+        "packagesPath": "/opt/opensim/.nuget/packages/",
+        "outputPath": "/opt/opensim/addon-modules/HoloPhysicsGuard/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/opt/opensim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Framework/OpenSim.Framework.csproj"
+              },
+              "/opt/opensim/OpenSim/Region/Framework/OpenSim.Region.Framework.csproj": {
+                "projectPath": "/opt/opensim/OpenSim/Region/Framework/OpenSim.Region.Framework.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MessagePack": {
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

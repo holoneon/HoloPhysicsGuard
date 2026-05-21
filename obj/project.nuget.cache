@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "1M7OahZ1m0s=",
+  "success": true,
+  "projectFilePath": "/opt/opensim/addon-modules/HoloPhysicsGuard/HoloPhysicsGuard.csproj",
+  "expectedPackageFiles": [
+    "/opt/opensim/.nuget/packages/messagepack/2.5.198/messagepack.2.5.198.nupkg.sha512",
+    "/opt/opensim/.nuget/packages/messagepack.annotations/2.5.198/messagepack.annotations.2.5.198.nupkg.sha512",
+    "/opt/opensim/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "/opt/opensim/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "/opt/opensim/.nuget/packages/microsoft.net.stringtools/17.6.3/microsoft.net.stringtools.17.6.3.nupkg.sha512",
+    "/opt/opensim/.nuget/packages/pipelines.sockets.unofficial/2.2.16/pipelines.sockets.unofficial.2.2.16.nupkg.sha512",
+    "/opt/opensim/.nuget/packages/stackexchange.redis/2.13.1/stackexchange.redis.2.13.1.nupkg.sha512",
+    "/opt/opensim/.nuget/packages/system.io.hashing/10.0.2/system.io.hashing.10.0.2.nupkg.sha512",
+    "/opt/opensim/.nuget/packages/system.io.pipelines/8.0.0/system.io.pipelines.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
